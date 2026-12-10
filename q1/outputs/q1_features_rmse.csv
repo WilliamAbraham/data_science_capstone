@@ -1,0 +1,5 @@
+model,mean,std
+lasso (40 measures),81.14,1.3
+lasso + ratios,80.98,1.37
+ridge + splines,81.76,1.49
+ridge + ratios + splines,81.6,1.56

@@ -1,0 +1,26 @@
+model,fold,best_params,rmse
+mean,0,{},151.58317363488703
+mean,1,{},149.10434092859688
+mean,2,{},153.64737843184972
+mean,3,{},148.11631238300546
+mean,4,{},149.74467082328493
+ols,0,{},82.03558350794013
+ols,1,{},79.00760174262531
+ols,2,{},81.70875292868482
+ols,3,{},82.57025664115538
+ols,4,{},80.9356904698434
+ridge,0,{'ridge__alpha': np.float64(24.658329458549105)},82.02412907587706
+ridge,1,{'ridge__alpha': np.float64(24.658329458549105)},78.97242718522189
+ridge,2,{'ridge__alpha': np.float64(24.658329458549105)},81.60771653581592
+ridge,3,{'ridge__alpha': np.float64(24.658329458549105)},82.54557182456396
+ridge,4,{'ridge__alpha': np.float64(24.658329458549105)},80.86765966770508
+lasso,0,{'lasso__alpha': np.float64(0.3752055855124282)},82.01358297995023
+lasso,1,{'lasso__alpha': np.float64(0.3752055855124282)},79.08149297349946
+lasso,2,{'lasso__alpha': np.float64(0.3752055855124282)},81.44585288129743
+lasso,3,{'lasso__alpha': np.float64(0.3752055855124282)},82.39006723295753
+lasso,4,{'lasso__alpha': np.float64(0.23345864076016243)},80.77042379520047
+gbm,0,"{'histgradientboostingregressor__learning_rate': np.float64(0.06333268775321842), 'histgradientboostingregressor__max_depth': 2, 'histgradientboostingregressor__max_iter': 256, 'histgradientboostingregressor__min_samples_leaf': 24}",84.12655377979088
+gbm,1,"{'histgradientboostingregressor__learning_rate': np.float64(0.06333268775321842), 'histgradientboostingregressor__max_depth': 2, 'histgradientboostingregressor__max_iter': 256, 'histgradientboostingregressor__min_samples_leaf': 24}",80.48006026734124
+gbm,2,"{'histgradientboostingregressor__learning_rate': np.float64(0.06333268775321842), 'histgradientboostingregressor__max_depth': 2, 'histgradientboostingregressor__max_iter': 256, 'histgradientboostingregressor__min_samples_leaf': 24}",83.12652658469524
+gbm,3,"{'histgradientboostingregressor__learning_rate': np.float64(0.07357031542417702), 'histgradientboostingregressor__max_depth': 2, 'histgradientboostingregressor__max_iter': 351, 'histgradientboostingregressor__min_samples_leaf': 69}",83.00891692695141
+gbm,4,"{'histgradientboostingregressor__learning_rate': np.float64(0.06333268775321842), 'histgradientboostingregressor__max_depth': 2, 'histgradientboostingregressor__max_iter': 256, 'histgradientboostingregressor__min_samples_leaf': 24}",81.4452922799709

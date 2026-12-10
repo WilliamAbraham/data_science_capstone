@@ -1,0 +1,8 @@
+{
+  "chosen": "lasso",
+  "cv_rmse_mean": 81.14,
+  "cv_rmse_sd": 1.3,
+  "final_params": {
+    "lasso__alpha": 0.3752055855124282
+  }
+}

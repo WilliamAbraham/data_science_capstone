@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.DS_Store
+.superpowers/
+
+# Course materials: keep out of version control (add back if your course allows sharing)
+*.pdf
+*.csv
+!*/outputs/*.csv

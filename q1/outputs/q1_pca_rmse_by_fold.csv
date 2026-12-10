@@ -1,0 +1,6 @@
+model,fold,best_params,rmse
+pcr,0,{'pca__n_components': 38},82.04541230408456
+pcr,1,{'pca__n_components': 36},78.94196878635015
+pcr,2,{'pca__n_components': 38},81.67025804007174
+pcr,3,{'pca__n_components': 36},82.55930956905883
+pcr,4,{'pca__n_components': 36},80.93198205550074

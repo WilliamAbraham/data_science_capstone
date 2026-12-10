@@ -1,0 +1,6 @@
+model,rmse_mean,rmse_sd
+mean,150.44,2.19
+ols,81.25,1.39
+ridge,81.2,1.39
+lasso,81.14,1.3
+gbm,82.44,1.46
